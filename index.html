@@ -11,6 +11,9 @@
   <style>
     .repo-link { color: #d3f970; font-size: 14px; font-weight: 650; align-self: flex-start; margin: 0 0 16px; text-decoration: underline; text-underline-offset: 3px; }
     .repo-link:hover { color: #fff; }
+    .contact-card > .cv-download { display:flex; align-items:center; justify-content:space-between; gap:18px; width:100%; margin-top:5px; padding:12px 15px; border:1px solid var(--accent); border-radius:8px; background:var(--accent); color:var(--bg); font-size:15px; font-weight:750; letter-spacing:0; text-decoration:none; }
+    .contact-card > .cv-download:hover { background:#e4ff9d; color:var(--bg); }
+    .cv-download span { font-size:12px; font-weight:700; letter-spacing:.025em; }
   </style>
   <script defer src="app.js"></script>
 </head>
@@ -202,6 +205,7 @@
         <a href="mailto:achukhmanenkoo@gmail.com">achukhmanenkoo@gmail.com</a>
         <button type="button" class="copy-button" id="copy-email">Copy email</button>
         <span id="copy-status" class="copy-status" role="status"></span>
+        <a class="cv-download" href="Oleksandr-Chukhmanenko-CV.pdf" download="Oleksandr Chukhmanenko CV.pdf">Download CV <span>PDF ↓</span></a>
       </div>
     </section>
   </main>
@@ -211,4 +215,5 @@
   </footer>
 </body>
 </html>
+
 
