@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101211">
+  <title>Oleksandr Chukhmanenko — Game Audio Portfolio</title>
+  <meta name="description" content="Game audio and sound design portfolio by Oleksandr Chukhmanenko. Explore the audio work behind FARM, Night Protocol, Broken Deck and RatRace.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell nav-inner">
+      <a class="identity" href="#top" aria-label="Oleksandr Chukhmanenko, home">
+        <span class="monogram" aria-hidden="true">OC<span></span></span>
+        <span class="identity-text">OLEKSANDR<br>CHUKHMANENKO</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#showreel">Showreel</a>
+        <a href="#work">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-contact" href="mailto:achukhmanenkoo@gmail.com">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="sound-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> GAME AUDIO PORTFOLIO</p>
+        <h1 id="hero-title">Sound for<br>interactive<br><span>worlds.</span></h1>
+        <p class="hero-name">Oleksandr Chukhmanenko</p>
+        <p class="hero-description">Game Development student focused on sound design and technical audio implementation for games.</p>
+        <div class="hero-actions">
+          <button type="button" class="button button-primary" data-play="0"><span class="play-icon" aria-hidden="true"></span> Play showreel</button>
+          <a class="button button-secondary" href="#work">Explore projects</a>
+        </div>
+      </div>
+
+      <div class="showreel" id="showreel">
+        <div class="showreel-head">
+          <div><p class="micro">FULL SHOWREEL</p><h2>Game Audio Demo</h2></div>
+          <span class="duration">4:03</span>
+        </div>
+        <div class="video-stage" id="video-stage">
+          <button class="video-poster" type="button" data-play="0" aria-label="Play the full four-minute game audio showreel">
+            <span class="mosaic" aria-hidden="true">
+              <span class="mosaic-item farm"><img src="farm.webp" alt=""></span>
+              <span class="mosaic-item night"><img src="night-protocol.webp" alt=""></span>
+              <span class="mosaic-item broken"><img src="broken-deck.webp" alt=""></span>
+              <span class="mosaic-item rat"><img src="ratrace.webp" alt=""></span>
+            </span>
+            <span class="poster-shade"></span>
+            <span class="poster-play"><span class="play-icon"></span></span>
+            <span class="poster-bottom">Gameplay &amp; in-game audio</span>
+          </button>
+        </div>
+        <div class="chapter-heading"><p class="micro">JUMP TO PROJECT</p><a href="https://youtu.be/nMQXOVa84zE" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
+        <div class="chapter-list" aria-label="Showreel chapters">
+          <button type="button" data-play="0" aria-current="true"><span>FARM</span><time>0:00</time></button>
+          <button type="button" data-play="81"><span>Night Protocol</span><time>1:21</time></button>
+          <button type="button" data-play="152"><span>Broken Deck</span><time>2:32</time></button>
+          <button type="button" data-play="197"><span>RatRace</span><time>3:17</time></button>
+        </div>
+      </div>
+    </section>
+
+    <div class="shell skill-strip" aria-label="Areas of focus">
+      <span>Sound design</span><span class="strip-dot"></span>
+      <span>Audio implementation</span><span class="strip-dot"></span>
+      <span>3D spatial audio</span><span class="strip-dot"></span>
+      <span>Unity &amp; FMOD</span>
+    </div>
+
+    <section class="shell work-section" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <div><p class="eyebrow"><span class="line-marker"></span> SELECTED WORK</p><h2 id="work-title">Four games.<br><span>Different sound worlds.</span></h2></div>
+        <p>Audio from four team projects, covering interaction, environments, interfaces and gameplay feedback.</p>
+      </div>
+
+      <div class="projects">
+        <article class="project">
+          <a class="project-media farm-media" href="#showreel" data-play-link="0" aria-label="Play the FARM chapter">
+            <img src="farm.webp" alt="FARM gameplay with vegetable plots and a colorful farm environment" loading="eager">
+            <span class="media-overlay"></span>
+            <span class="media-kind">Farming simulation</span>
+            <span class="media-play" aria-hidden="true"><span class="play-icon"></span></span>
+          </a>
+          <div class="project-body">
+            <div class="project-title"><h3>FARM</h3><span class="chapter-time">0:00</span></div>
+            <p>A lively farming environment, shaped through spatial machinery audio, responsive crop interactions and everyday gameplay sounds.</p>
+            <ul class="sound-list" aria-label="Audio contributions">
+              <li>3D tractor, bulldozer, beehive &amp; air conditioning</li>
+              <li>Surface-based footsteps &amp; environmental ambience</li>
+              <li>Planting, maturation, harvesting &amp; shop feedback</li>
+              <li>Menu music, UI hover &amp; clicks</li>
+            </ul>
+            <button type="button" class="project-watch" data-play="0"><span class="play-icon"></span> Watch audio demo <span>0:00–1:21</span></button>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project-media night-media" href="#showreel" data-play-link="81" aria-label="Play the Night Protocol chapter">
+            <img src="night-protocol.webp" alt="Night Protocol generator in a dark station interior" loading="eager">
+            <span class="media-overlay"></span>
+            <span class="media-kind">Psychological horror · Diploma project</span>
+            <span class="media-play" aria-hidden="true"><span class="play-icon"></span></span>
+          </a>
+          <div class="project-body">
+            <div class="project-title"><h3>Night Protocol</h3><span class="chapter-time">1:21</span></div>
+            <p>Audio for a first-person horror prototype at an isolated radio station, balancing unsettling ambience with tactile equipment feedback.</p>
+            <ul class="sound-list" aria-label="Audio contributions">
+              <li>Environmental ambience &amp; ladder footsteps</li>
+              <li>Door, light switch, lever &amp; inspection sounds</li>
+              <li>Terminal, CCTV &amp; 3D generator audio</li>
+              <li>In-game minigame and task feedback</li>
+            </ul>
+            <button type="button" class="project-watch" data-play="81"><span class="play-icon"></span> Watch audio demo <span>1:21–2:32</span></button>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project-media broken-media" href="#showreel" data-play-link="152" aria-label="Play the Broken Deck chapter">
+            <img src="broken-deck.webp" alt="Dark Broken Deck card table and masked opponent at night" loading="lazy">
+            <span class="media-overlay"></span>
+            <span class="media-kind">Atmospheric card game</span>
+            <span class="media-play" aria-hidden="true"><span class="play-icon"></span></span>
+          </a>
+          <div class="project-body">
+            <div class="project-title"><h3>Broken Deck</h3><span class="chapter-time">2:32</span></div>
+            <p>A dark card-game setting in which subtle sounds support the tension, give cards physical presence and reinforce the interface.</p>
+            <ul class="sound-list" aria-label="Audio contributions">
+              <li>Menu music &amp; environmental ambience</li>
+              <li>Button clicks &amp; level selection</li>
+              <li>Card dealing and card interaction sounds</li>
+              <li>Typewriter-style text reveal audio</li>
+            </ul>
+            <button type="button" class="project-watch" data-play="152"><span class="play-icon"></span> Watch audio demo <span>2:32–3:17</span></button>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project-media rat-media" href="#showreel" data-play-link="197" aria-label="Play the RatRace chapter">
+            <img src="ratrace.webp" alt="RatRace mobile multiplayer game menu set in a colorful kitchen" loading="lazy">
+            <span class="media-overlay"></span>
+            <span class="media-kind">Mobile multiplayer · In development</span>
+            <span class="media-play" aria-hidden="true"><span class="play-icon"></span></span>
+          </a>
+          <div class="project-body">
+            <div class="project-title"><h3>RatRace</h3><span class="chapter-time">3:17</span></div>
+            <p>FMOD audio implementation for a fast-paced multiplayer game about mice competing to gather food in a shared kitchen.</p>
+            <ul class="sound-list" aria-label="Audio contributions">
+              <li>Menu music, match countdown &amp; start/end cues</li>
+              <li>Footsteps, jumping, dash &amp; traps</li>
+              <li>Food pickup &amp; deposit feedback</li>
+              <li>Mouse hit and cat attack audio</li>
+            </ul>
+            <button type="button" class="project-watch" data-play="197"><span class="play-icon"></span> Watch audio demo <span>3:17–4:03</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="shell about-section" aria-labelledby="about-title">
+      <div class="about-panel">
+        <div class="about-heading">
+          <p class="eyebrow"><span class="line-marker"></span> ABOUT ME</p>
+          <h2 id="about-title">Designing sound.<br><span>Making it work.</span></h2>
+          <div class="wave-art" aria-hidden="true"></div>
+        </div>
+        <div class="about-copy">
+          <p>I'm Oleksandr, a Game Development student at Collegium Da Vinci in Poznań. My focus is the role audio plays in immersive, responsive and readable game experiences.</p>
+          <p>I work on both the creative and technical sides of game audio, from sound selection and editing to connecting audio events with gameplay. These team projects demonstrate my audio contributions across different genres.</p>
+          <div class="tool-group">
+            <h3>Tools &amp; focus areas</h3>
+            <div class="tool-tags"><span>Unity</span><span>FMOD Studio</span><span>Game Audio</span><span>Sound Effects</span><span>Spatial Audio</span><span>Audio Editing</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section shell" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow"><span class="line-marker"></span> CONTACT</p>
+        <h2 id="contact-title">Let's talk<br><span>game audio.</span></h2>
+        <p>Open to discussing game projects, audio work and opportunities.</p>
+      </div>
+      <div class="contact-card">
+        <p class="micro">EMAIL</p>
+        <a href="mailto:achukhmanenkoo@gmail.com">achukhmanenkoo@gmail.com</a>
+        <button type="button" class="copy-button" id="copy-email">Copy email</button>
+        <span id="copy-status" class="copy-status" role="status"></span>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <span>© 2026 Oleksandr Chukhmanenko</span>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
+
